@@ -48,7 +48,7 @@ Serving as a reviewer for conferences and journals including
 **ICLR，NeurIPS, ICML, CVPR, AAAI, ACM MM, IJCAI, ECCV, TIP, TMM, TKDE, TIFS, TOSN, PR, NN, and JBHI**.
 
 
-# 📝 Selected Publications 
+# 📝 Selected Publications (as First or Corresponding Author)
 
 <!--
 <div class='paper-box'>
@@ -56,7 +56,7 @@ Serving as a reviewer for conferences and journals including
     <div>
       <div class="badge">
         CVPR 2016</div>
-      <img src='images/500x300.png' alt="sym" width="100%">
+      <img src='images/300x200.png' alt="sym" width="100%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -78,7 +78,7 @@ Serving as a reviewer for conferences and journals including
     <div>
       <div class="badge">
         ICML 2026</div>
-      <img src='images/ICML2026_CCL_Framework.png' alt="sym" width="100%">
+      <img src='images/ICML2026_CCL_Framework.png' alt="sym" width="50%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -101,7 +101,7 @@ Forty-third International Conference on Machine Learning (ICML 2026), **regular*
     <div>
       <div class="badge">
         AAAI 2026</div>
-      <img src='images/AAAI2026_ATCH_Framework.png' alt="sym" width="100%">
+      <img src='images/AAAI2026_ATCH_Framework.png' alt="sym" width="60%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -124,7 +124,7 @@ Fourty AAAI Conference on Artificial Intelligence (AAAI 2026), **oral**.
     <div>
       <div class="badge">
         NeurIPS 2025</div>
-      <img src='images/NeurIPS2025_NACD_Framework.png' alt="sym" width="100%">
+      <img src='images/NeurIPS2025_NACD_Framework.png' alt="sym" width="70%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -147,7 +147,7 @@ The Thirty-Ninth Annual Conference on Neural Information Processing Systems (Neu
     <div>
       <div class="badge">
         AAAI 2025</div>
-      <img src='images/AAAI2025_DiCA_Framework.png' alt="sym" width="100%">
+      <img src='images/AAAI2025_DiCA_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -170,7 +170,7 @@ Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI 2025), **poster**.
     <div>
       <div class="badge">
         IEEE Signal Processing Letters (SPL)</div>
-      <img src='images/SPL2024_MetaVG_Framework.png' alt="sym" width="100%">
+      <img src='images/SPL2024_MetaVG_Framework.png' alt="sym" width="90%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
