@@ -78,7 +78,7 @@ Serving as a reviewer for conferences and journals including
     <div>
       <div class="badge">
         ICML 2026</div>
-      <img src='images/ICML2026_CCL_Framework.png' alt="sym" width="50%">
+      <img src='images/ICML2026_CCL_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -101,7 +101,7 @@ Forty-third International Conference on Machine Learning (ICML 2026), **regular*
     <div>
       <div class="badge">
         AAAI 2026</div>
-      <img src='images/AAAI2026_ATCH_Framework.png' alt="sym" width="60%">
+      <img src='images/AAAI2026_ATCH_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -124,7 +124,7 @@ Fourty AAAI Conference on Artificial Intelligence (AAAI 2026), **oral**.
     <div>
       <div class="badge">
         NeurIPS 2025</div>
-      <img src='images/NeurIPS2025_NACD_Framework.png' alt="sym" width="70%">
+      <img src='images/NeurIPS2025_NACD_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -170,7 +170,7 @@ Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI 2025), **poster**.
     <div>
       <div class="badge">
         IEEE Signal Processing Letters (SPL)</div>
-      <img src='images/SPL2024_MetaVG_Framework.png' alt="sym" width="90%">
+      <img src='images/SPL2024_MetaVG_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -194,7 +194,7 @@ IEEE Signal Processing Letters (SPL), 2023.
     <div>
       <div class="badge">
         MM 2026</div>
-      <img src='images/MM2026_RECH_Framework.png' alt="sym" width="100%">
+      <img src='images/MM2026_RECH_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -217,7 +217,7 @@ linshuang kang, Yuan Sun, Yanan Li#, **Chao Su#**
     <div>
       <div class="badge">
         AAAI 2027</div>
-      <img src='images/AAAI2027_ARCL_Framework.png' alt="sym" width="100%">
+      <img src='images/AAAI2027_ARCL_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -240,7 +240,7 @@ The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027).
     <div>
       <div class="badge">
         Arxiv 2026</div>
-      <img src='images/Arxiv2026_CTRL_Framework.png' alt="sym" width="100%">
+      <img src='images/Arxiv2026_CTRL_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
@@ -263,7 +263,7 @@ Arxiv 2026.
     <div>
       <div class="badge">
         Arxiv 2026</div>
-      <img src='images/Arxiv2026_DGVR_Framework.png' alt="sym" width="100%">
+      <img src='images/Arxiv2026_DGVR_Framework.png' alt="sym" width="80%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
