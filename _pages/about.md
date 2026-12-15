@@ -147,7 +147,7 @@ Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI 2025), **poster**.
 </div>
 </div>
 
-
+<!-- ACMMM2026--RECH论文 -->
 <!-- <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
@@ -166,6 +166,25 @@ linshuang kang, Yuan Sun, Yanan Li#, **Chao Su#**
 
 </div>
 </div> -->
+
+ <div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">
+        MM 2026</div>
+      <img src='images/MM2026_RECH_Framework.png' alt="sym" width="100%">
+    </div>
+  </div>
+<div class='paper-box-text' markdown="1">
+
+[Robust Evidential Cross-Modal Hashing with Partial Labels](https://openreview.net/pdf?id=ohVY8QMFAy)
+
+linshuang kang, Yuan Sun, Yanan Li#, **Chao Su#**
+
+34th ACM International Conference on Multimedia (MM 2026), **poster**.
+
+</div>
+</div>
 
 
 # 📖 Educations
