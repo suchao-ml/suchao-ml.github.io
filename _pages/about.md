@@ -48,7 +48,8 @@ Serving as a reviewer for conferences and journals including
 **ICLR，NeurIPS, ICML, CVPR, AAAI, ACM MM, IJCAI, ECCV, TIP, TMM, TKDE, TIFS, TOSN, PR, NN, and JBHI**.
 
 
-# 📝 Selected Publications (as First or Corresponding Author)
+# 📝 Selected Publications
+# (as First or Corresponding Author)
 
 <!--
 <div class='paper-box'>
