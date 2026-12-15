@@ -69,6 +69,10 @@ Serving as a reviewer for conferences and journals including
 </div>
 -->
 
+<!-- ICML2026------------------------------------------------------CCL论文--------------------------------------------------------------------------------------------------->
+<!-- ICML2026------------------------------------------------------CCL论文--------------------------------------------------------------------------------------------------->
+<!-- ICML2026------------------------------------------------------CCL论文--------------------------------------------------------------------------------------------------->
+
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
@@ -87,6 +91,10 @@ Forty-third International Conference on Machine Learning (ICML 2026), **regular*
 
 </div>
 </div>
+
+<!-- AAAI2026------------------------------------------------------ATCH论文--------------------------------------------------------------------------------------------------->
+<!-- AAAI2026------------------------------------------------------ATCH论文--------------------------------------------------------------------------------------------------->
+<!-- AAAI2026------------------------------------------------------ATCH论文--------------------------------------------------------------------------------------------------->
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -107,6 +115,9 @@ Fourty AAAI Conference on Artificial Intelligence (AAAI 2026), **oral**.
 </div>
 </div>
 
+<!-- NeurIPS2025------------------------------------------------------NACD论文--------------------------------------------------------------------------------------------------->
+<!-- NeurIPS2025------------------------------------------------------NACD论文--------------------------------------------------------------------------------------------------->
+<!-- NeurIPS2025------------------------------------------------------NACD论文--------------------------------------------------------------------------------------------------->
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -127,6 +138,9 @@ The Thirty-Ninth Annual Conference on Neural Information Processing Systems (Neu
 </div>
 </div>
 
+<!-- AAAI2025------------------------------------------------------DiCA论文--------------------------------------------------------------------------------------------------->
+<!-- AAAI2025------------------------------------------------------DiCA论文--------------------------------------------------------------------------------------------------->
+<!-- AAAI2025------------------------------------------------------DiCA论文--------------------------------------------------------------------------------------------------->
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -147,8 +161,35 @@ Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI 2025), **poster**.
 </div>
 </div>
 
-<!-- ACMMM2026--RECH论文 -->
-<!-- <div class='paper-box'>
+<!-- SPL2024------------------------------------------------------MetaVG论文--------------------------------------------------------------------------------------------------->
+<!-- SPL2024------------------------------------------------------MetaVG论文--------------------------------------------------------------------------------------------------->
+<!-- SPL2024------------------------------------------------------MetaVG论文--------------------------------------------------------------------------------------------------->
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">
+        IEEE Signal Processing Letters (SPL)</div>
+      <img src='images/SPL2024_MetaVG_Framework.png' alt="sym" width="100%">
+    </div>
+  </div>
+<div class='paper-box-text' markdown="1">
+
+[MetaVG: A Meta-Learning Framework for
+Visual Grounding](https://ieeexplore.ieee.org/abstract/document/10365212)
+
+**Chao Su**, Zhi Li, Tianyi Lei, Dezhong Peng, Xu Wang
+
+IEEE Signal Processing Letters (SPL), 2023.
+
+</div>
+</div>
+
+<!-- ACMMM2026------------------------------------------------------RECH论文--------------------------------------------------------------------------------------------------->
+<!-- ACMMM2026------------------------------------------------------RECH论文--------------------------------------------------------------------------------------------------->
+<!-- ACMMM2026------------------------------------------------------RECH论文--------------------------------------------------------------------------------------------------->
+
+<div class='paper-box'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">
@@ -165,23 +206,74 @@ linshuang kang, Yuan Sun, Yanan Li#, **Chao Su#**
 34th ACM International Conference on Multimedia (MM 2026), **poster**.
 
 </div>
-</div> -->
+</div>
+
+<!-- AAAI2027------------------------------------------------------ARCL论文--------------------------------------------------------------------------------------------------->
+<!-- AAAI2027------------------------------------------------------ARCL论文--------------------------------------------------------------------------------------------------->
+<!-- AAAI2027------------------------------------------------------ARCL论文--------------------------------------------------------------------------------------------------->
 
  <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">
-        MM 2026</div>
-      <img src='images/MM2026_RECH_Framework.png' alt="sym" width="100%">
+        AAAI 2027</div>
+      <img src='images/AAAI2027_ARCL_Framework.png' alt="sym" width="100%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
 
-[Robust Evidential Cross-Modal Hashing with Partial Labels](https://openreview.net/pdf?id=ohVY8QMFAy)
+[Rethinking Cross-Modal Retrieval with Real-World Annotations]
 
-linshuang kang, Yuan Sun, Yanan Li#, **Chao Su#**
+Sheng Zhuge, Yongxiang Li, Yuan Sun, Yingke Chen, Dezhong Peng, **Chao Su#**
 
-34th ACM International Conference on Multimedia (MM 2026), **poster**.
+The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027).
+
+</div>
+</div>
+
+<!-- Arxiv2026------------------------------------------------------丁彤CTRL论文--------------------------------------------------------------------------------------------------->
+<!-- Arxiv2026------------------------------------------------------丁彤CTRL论文--------------------------------------------------------------------------------------------------->
+<!-- Arxiv2026------------------------------------------------------丁彤CTRL论文--------------------------------------------------------------------------------------------------->
+
+ <div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">
+        Arxiv 2026</div>
+      <img src='images/Arxiv2026_CTRL_Framework.png' alt="sym" width="100%">
+    </div>
+  </div>
+<div class='paper-box-text' markdown="1">
+
+[Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification](https://arxiv.org/pdf/2612.08131)
+
+Tong Ding, Yuan Sun, Xu Wang, Yongxiang Li, Xingfeng Li, **Chao Su#**
+
+Arxiv 2026.
+
+</div>
+</div>
+
+<!-- Arxiv2026------------------------------------------------------彭昶玮DGVR论文--------------------------------------------------------------------------------------------------->
+<!-- Arxiv2026------------------------------------------------------彭昶玮DGVR论文--------------------------------------------------------------------------------------------------->
+<!-- Arxiv2026------------------------------------------------------彭昶玮DGVR论文--------------------------------------------------------------------------------------------------->
+
+ <div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">
+        Arxiv 2026</div>
+      <img src='images/Arxiv2026_DGVR_Framework.png' alt="sym" width="100%">
+    </div>
+  </div>
+<div class='paper-box-text' markdown="1">
+
+[FocusthenDiscriminate:Discrepancy-GuidedVisualRefinementfor Multi-modalVehicleRe-Identification](https://arxiv.org/pdf/2612.01351)
+
+Tong Ding, Yuan Sun, Xu Wang, Yongxiang Li, Xingfeng Li, **Chao Su#**
+Changwei Peng†, Tong Ding†, Guangyu Huo, Yongxiang Li, Xu Wang, Yuan Sun, **Chao Su#**
+
+Arxiv 2026.
 
 </div>
 </div>
