@@ -19,14 +19,14 @@ redirect_from:
 # Short Bio
 I am currently a 3nd-year Ph.D. student in the College of Computer Science at Sichuan University, advised by Prof. Dezhong Peng and co-advised by Dr. Yuan Sun, Dr. Xu Wang, and Dr. Peng Hu.
 
-My research mainly focuses on Cross-modal Retrieval, Multi-view Learning, Multi-modal Object REID, and Weakly Supervised Learning. (<a href='https://scholar.google.com/citations?user=tYC8aK0AAAAJ'>
+My research mainly focuses on Cross-modal Retrieval, Multi-view Learning, Multi-modal Object REID, and Weakly Supervised Learning (<a href='https://scholar.google.com/citations?user=tYC8aK0AAAAJ'>
   <img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=google-scholar&style=flat" alt="Google Scholar">
 </a>).
 
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 One paper (corresponding author) was accepted by **AAAI 2026**! Congrats to Sheng, and coauthors!
-- *2026.10*: &nbsp;🏅 <span style="color: #C00000; font-weight: 700;">入选**中国科协青年科技人才培育工程博士生专项计划**.</span>
+- *2026.10*: &nbsp;🏅 <span style="color: #C00000; font-weight: 700;">入选**2026年度中国科协青年科技人才培育工程博士生专项计划**.</span>
 - *2026.09*: &nbsp;🎉🎉 One paper was accepted by **NeurIPS 2026**.
 - *2026.09*: I will serve as a reviewer for **ICLR 2027**.
 - *2026.07*: &nbsp;🎉🎉 One paper was accepted by **ACMMM 2026**.
