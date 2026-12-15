@@ -19,7 +19,7 @@ redirect_from:
 # Short Bio
 I am currently a 3nd-year Ph.D. student in the College of Computer Science at Sichuan University, advised by Prof. Dezhong Peng and co-advised by Dr. Yuan Sun, Dr. Xu Wang, and Dr. Peng Hu.
 
-My research mainly focuses on Cross-modal Retrieval, Multi-view Learning, Multi-modal Object REID, Noisy Label Learning, and Partial Label Learning. (<a href='https://scholar.google.com/citations?user=tYC8aK0AAAAJ'>
+My research mainly focuses on Cross-modal Retrieval, Multi-view Learning, Multi-modal Object REID, and Weakly Supervised Learning. (<a href='https://scholar.google.com/citations?user=tYC8aK0AAAAJ'>
   <img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=google-scholar&style=flat" alt="Google Scholar">
 </a>).
 
@@ -270,7 +270,6 @@ Arxiv 2026.
 
 [FocusthenDiscriminate:Discrepancy-GuidedVisualRefinementfor Multi-modalVehicleRe-Identification](https://arxiv.org/pdf/2612.01351)
 
-Tong Ding, Yuan Sun, Xu Wang, Yongxiang Li, Xingfeng Li, **Chao Su#**
 Changwei Peng†, Tong Ding†, Guangyu Huo, Yongxiang Li, Xu Wang, Yuan Sun, **Chao Su#**
 
 Arxiv 2026.
