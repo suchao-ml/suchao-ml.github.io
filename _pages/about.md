@@ -176,7 +176,7 @@ Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI 2025), **poster**.
   </div>
 <div class='paper-box-text' markdown="1">
 
-[Rethinking Cross-Modal Retrieval with Real-World Annotations]
+[Rethinking Cross-Modal Retrieval with Real-World Annotations](https://github.com/Leo-sen/ARCL/blob/main/media/AAAI-27_ARCL.pdf)
 
 Sheng Zhuge, Yongxiang Li, Yuan Sun, Yingke Chen, Dezhong Peng, **Chao Su#**
 
